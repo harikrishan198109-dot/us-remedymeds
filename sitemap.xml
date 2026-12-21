@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://us-remedymeds.onrender.com/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://us-remedymeds.onrender.com/img/semaglutide-vial.webp</image:loc>
+      <image:title>Remedy Meds semaglutide vial</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://us-remedymeds.onrender.com/img/semaglutide-box-bottle-vial.webp</image:loc>
+      <image:title>Remedy Meds semaglutide carton, pill bottle and vial</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://us-remedymeds.onrender.com/img/remedy-box-in-hands.webp</image:loc>
+      <image:title>Remedy Meds shipping box</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://us-remedymeds.onrender.com/img/remedy-box-in-hands-cutout.webp</image:loc>
+      <image:title>Remedy Meds box in hands</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://us-remedymeds.onrender.com/img/member-portal-and-kit.webp</image:loc>
+      <image:title>Remedy Meds member portal and kit</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://us-remedymeds.onrender.com/img/complete-care.webp</image:loc>
+      <image:title>Remedy Meds Complete Care</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://us-remedymeds.onrender.com/img/og-remedy-meds.png</image:loc>
+      <image:title>Remedy Meds social preview</image:title>
+    </image:image>
+  </url>
+</urlset>
